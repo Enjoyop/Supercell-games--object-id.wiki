@@ -1,6 +1,6 @@
 all csv IDS for v36:
 
-|#CSV files |#ID|
+|CSV files |ID|
 |-|-|
 |locales.csv|1|
 |billing_packages.csv|2|
@@ -20,16 +20,11 @@ all csv IDS for v36:
 |area_effects.csv|17|
 |items.csv|18|
 |maps.csv|19|
-
-skills.csv: 20
-
-campaign.csv: 21
-
-bosses.csv: 22
-
-cards.csv: 23
-
-animations.csv: 24
+|skills.csv|20|
+|campaign.csv|21|
+|bosses.csv|22|
+|cards.csv|23|
+|animations.csv|24|
 
 alliance_roles: 25
 
