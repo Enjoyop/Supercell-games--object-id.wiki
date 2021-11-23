@@ -1,15 +1,15 @@
 Welcome to the Supercell-Games.CsvID wiki!
 
 # CSV ID
-### [clash_of_clans](https://github.com/Enjoyop/Supercell-Games.CsvID/wiki/Clash-of-clans)
+### [clash_of_clans](https://github.com/Enjoyop/Supercell-Games.CsvID/wiki/clashOfClansCSV)
 
-### [boom_beach](https://github.com/Enjoyop/Supercell-games--object-id/wiki/Boom-beach)
+### [boom_beach](https://github.com/Enjoyop/Supercell-games--object-id/wiki/boomBeachCSV)
 
-### [brawl_stars](https://github.com/Enjoyop/Supercell-games--object-id/wiki/Brawl-stars)
+### [brawl_stars](https://github.com/Enjoyop/Supercell-games--object-id/wiki/brawlStarsCSV)
 
-### [rush_wars](https://github.com/Enjoyop/Supercell-games--object-id/wiki/Rush-wars)
+### [rush_wars](https://github.com/Enjoyop/Supercell-games--object-id/wiki/rushWarsCSV)
 
-### [hay_day_pop](https://github.com/Enjoyop/Supercell-games--object-id/wiki/Hay-day-pop)
+### [hay_day_pop](https://github.com/Enjoyop/Supercell-games--object-id/wiki/hayDayPopCSV)
 
 # Commands
 ## [clash_of_clans]()
