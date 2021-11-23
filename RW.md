@@ -17,6 +17,7 @@ major_version: `0` build_version: `284`
 |locations.csv|15|
 |environments.csv|16|
 |npc_team.csv|18|
+|client_globals.csv|20|
 |area_effect_objects.csv|22|
 |hq_levels.csv|23|
 |tutorials_home.csv|24|
@@ -28,13 +29,17 @@ major_version: `0` build_version: `284`
 |characters.csv|30|
 |buildings.csv|31|
 |home_buildings.csv|32|
+|health_bars.csv|33|
 |music.csv|34|
 |obstacles.csv|35|
 |home_decos.csv|36|
 |exp_levels.csv|37|
 |resource_packs.csv|38|
 |regions.csv|40|
+|news.csv|41|
 |alliance_roles.csv|42|
+|hints.csv|43|
+|helpshift.csv|44|
 |shop.csv|45|
 |abilitiy_cards.csv|46|
 |game_modes.csv|47|
@@ -42,4 +47,3 @@ major_version: `0` build_version: `284`
 |troop_cards.csv|49|
 |defence_cards.csv|50|
 |rarities.csv|51|
-|
