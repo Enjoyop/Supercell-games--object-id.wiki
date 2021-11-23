@@ -17,7 +17,7 @@ major_verison : `43` build_verison: `87`
 |alliance_badges.csv|13|
 |globals.csv|14|
 |townhall_levels.csv|15|
-||16|
+|prototypes.csv|16|
 |npcs.csv|17|
 |decos.csv|18|
 |resource_packs.csv|19|
@@ -47,4 +47,16 @@ major_verison : `43` build_verison: `87`
 |letters.csv|47|
 |ranks.csv|48|
 |countries.csv|49|
-|||
+|boombox.csv|52|
+|heroes.csv|53|
+|hero_abilities.csv|54|
+|offers.csv|55|
+|deeplinks.csv|56|
+|sectors.csv|57|
+|sector_bonuses.csv|58|
+|boosters.csv|59|
+|warship_items.csv|60|
+|warship_ranks.csv|61|
+|triggers.csv|62|
+|event_proto_rewards.csv|63|
+|magic_items.csv|64|
