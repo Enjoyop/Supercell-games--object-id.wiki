@@ -25,54 +25,30 @@ all csv IDS for v36:
 |bosses.csv|22|
 |cards.csv|23|
 |animations.csv|24|
-
-alliance_roles: 25
-
-tutorial.csv: 26
-
-tiles.csv: 27
-
-player_thumbnails.csv: 28
-
-skins.csv: 29
-
-faces.csv: 30
-
-pins.csv: 35
-
-hints.csv: 36
-
-map_blocks.csv: 37
-
-skinsrarity.csv: 38
-
-milestones.csv: 39
-
-messages.csv: 40
-
-themes.csv: 41
-
-links.csv: 42
-
-name_colors.csv: 43
-
-skin_confs: 44
-
-shop_items.csv: 45
-
-color_gradients.csv: 46
-
-location_themes.csv: 47
-
-game_mode_variations.csv: 48
-
-challenges.csv: 49
-
-accessories.csv: 50
-
-local_notifications.csv: 51
-
-emotes.csv: 52
+|alliance_roles|25|
+|tutorial.csv|26|
+|tiles.csv|27|
+|player_thumbnails.csv|28|
+|skins.csv|29|
+|faces.csv|30|
+|pins.csv|35|
+|hints.csv|36|
+|map_blocks.csv|37|
+|skinsrarity.csv|38|
+|milestones.csv|39|
+|messages.csv|40|
+|themes.csv|41|
+|links.csv|42|
+|name_colors.csv|43|
+|skin_confs.csv|44|
+|shop_items.csv|45|
+|color_gradients.csv|46|
+|location_themes.csv|47|
+|game_mode_variations.csv|48|
+|challenges.csv|49|
+|accessories.csv|50|
+|local_notifications.csv|51|
+|emotes.csv|52|
 
 emote_bundles.csv: 53
 
