@@ -1,27 +1,19 @@
 all csv IDS for v36:
 
-|CSV files  |ID|
+|CSV files |ID|
 |-|-|
 |locales.csv|1|
 |billing_packages.csv|2|
 |globals.csv|3|
 |sounds.csv|4|
-
-resources.csv: 5
-
-projectiles.csv: 6
-
-effects.csv: 7
-
-alliance_badges.csv: 8
-
-client_globals.csv: 9
-
-health_bars.csv: 11
-
-music.csv: 12
-
-credits.csv: 13
+|resources.csv|5|
+|projectiles.csv|6|
+|effects.csv|7|
+|alliance_badges.csv|8|
+|client_globals.csv|9|
+|health_bars.csv|11|
+|music.csv|12|
+|credits.csv|13|
 
 region.csv: 14
 
