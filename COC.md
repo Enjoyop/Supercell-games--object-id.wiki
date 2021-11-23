@@ -41,3 +41,14 @@ major_version: `14` build_version: `211`
 |gem_bundles.csv|38|
 |village_objects.csv|39|
 |calendar_event_functions.csv|40|
+|boombox.csv|41|
+|event_entries.csv|42|
+|deeplinks.csv|43|
+|leagues2.csv|44|
+|tasks.csv|45|
+|boosters.csv|46|
+|trader.csv|47|
+|war_leagues.csv|48|
+|weapons.csv|49|
+|offer_settings.csv|50|
+|chat_rules.csv|51|
