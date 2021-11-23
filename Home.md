@@ -1,16 +1,10 @@
 Welcome to the Supercell-Games.CsvID wiki!
 
-for `Clash of Clans`
+### [clash_of_clans csv id](https://github.com/Enjoyop/Supercell-Games.CsvID/wiki/Clash-of-clans)
 
-### [csv id](https://github.com/Enjoyop/Supercell-Games.CsvID/wiki/Clash-of-clans)
+### [boom_beach csv id]()
+### [brawl_stars csv id](https://github.com/Enjoyop/Supercell-games--object-id/wiki/Brawl-stars)
 
-for `Brawl Stars`
+### [rush_wars csv id](https://github.com/Enjoyop/Supercell-games--object-id/wiki/Rush-wars)
 
-### [csv id](https://github.com/Enjoyop/Supercell-games--object-id/wiki/Brawl-stars)
-
-for `Rush Wars`
-
-### [csv id](https://github.com/Enjoyop/Supercell-games--object-id/wiki/Rush-wars)
-
-for `Hay Day Pop`
-### [csv_id](https://github.com/Enjoyop/Supercell-games--object-id/wiki/Hay-day-pop)
+### [hay_day_pop csv id](https://github.com/Enjoyop/Supercell-games--object-id/wiki/Hay-day-pop)
