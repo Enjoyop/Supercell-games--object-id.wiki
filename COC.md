@@ -27,3 +27,6 @@ major_version: `14` build_version: `211`
 |credits.csv|24|
 |starter_pass_tasks.csv|25|
 |spells.csv|26|
+|hints.csv|27|
+|heroes.csv|28|
+|leauges.csv|29|
