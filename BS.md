@@ -1,6 +1,6 @@
 all csv IDS for v36:
 
-|CSV files |ID|
+|#CSV files |#ID|
 |-|-|
 |locales.csv|1|
 |billing_packages.csv|2|
@@ -14,18 +14,12 @@ all csv IDS for v36:
 |health_bars.csv|11|
 |music.csv|12|
 |credits.csv|13|
-
-region.csv: 14
-
-locations.csv: 15
-
-characters.csv: 16
-
-area_effects.csv: 17
-
-items.csv: 18
-
-maps.csv: 19
+|region.csv|14|
+|locations.csv|15|
+|characters.csv|16|
+|area_effects.csv|17|
+|items.csv|18|
+|maps.csv|19|
 
 skills.csv: 20
 
