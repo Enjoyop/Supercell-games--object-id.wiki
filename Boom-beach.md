@@ -2,4 +2,7 @@ major_verison : `43` build_verison: `87`
 
 |CSV files |ID|
 |-|-|
-|globals.csv|1|
+|buildings.csv|1|
+|resources.csv|3|
+|characters.csv|4|
+|obstacles.csv|8|
