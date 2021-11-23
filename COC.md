@@ -40,3 +40,4 @@ major_version: `14` build_version: `211`
 |variables.csv|37|
 |gem_bundles.csv|38|
 |village_objects.csv|39|
+|calendar_event_functions.csv|40|
