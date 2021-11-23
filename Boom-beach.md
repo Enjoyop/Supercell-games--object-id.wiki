@@ -27,4 +27,11 @@ major_verison : `43` build_verison: `87`
 |credits.csv|24|
 |faq.csv|25|
 |spells.csv|26|
+|hints.csv|27|
+|landing_ships.csv|28|
+|artifacts.csv|29|
+|artifact_bonuses.csv|30|
+|deepsea_parameters.csv|31|
+|exploration_costs.csv|32|
+|resource_ships.csv|35|
 |ranks.csv|48|
