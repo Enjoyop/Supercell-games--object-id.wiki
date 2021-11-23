@@ -52,3 +52,7 @@ major_version: `14` build_version: `211`
 |weapons.csv|49|
 |offer_settings.csv|50|
 |chat_rules.csv|51|
+|skins.csv|52|
+|pass_tasks.csv|53|
+|deploy_steps.csv|54|
+|upgrade_tasks.csv|55|
