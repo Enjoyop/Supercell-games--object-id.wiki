@@ -30,3 +30,9 @@ major_version: `14` build_version: `211`
 |hints.csv|27|
 |heroes.csv|28|
 |leauges.csv|29|
+|starter_pass.csv|30|
+|war.csv|31|
+|regions.csv|32|
+|client_globals.csv|33|
+|alliance_badge_layers.csv|34|
+|alliance_levels.csv|35|
