@@ -1,4 +1,5 @@
-"version: 14.211": {
+"version: 14.211":
+{
 	"buildings.csv": 1,
 	"locales.csv": 2,
   "resources.csv": 3,
