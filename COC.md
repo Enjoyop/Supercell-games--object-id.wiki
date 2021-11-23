@@ -1,7 +1,8 @@
 major_version: `14` build_version: `257`
-"version: 14.211": {
-  "buildings.csv": 1,
-  "locales.csv": 2,
+|CSV files |ID|
+|-|-|
+|buildings.csv|1|
+|"locales.csv"|2|
   "resources.csv": 3,
   "characters.csv": 4,
   "animations.csv": 5,
