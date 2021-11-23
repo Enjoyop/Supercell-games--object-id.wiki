@@ -1,4 +1,4 @@
-major_version: `14` build_version: `257`
+major_version: `14` build_version: `211`
 |CSV files |ID|
 |-|-|
 |buildings.csv|1|
@@ -18,9 +18,9 @@ major_version: `14` build_version: `257`
 |townhall_levels.csv|15|
 |alliance_portal.csv|16|
 |npcs.csv|17|
-  "decos.csv": 18,
-  "resource_packs.csv": 19,
-  "shields.csv": 20,
-  "missions.csv": 21,
-  "billing_packages.csv": 22,
-  "achievements.csv": 23
+|decos.csv|18|
+|resource_packs.csv|19|
+|shields.csv|20|
+|missions.csv|21|
+|billing_packages.csv|22|
+|achievements.csv|23|
