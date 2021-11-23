@@ -2,11 +2,10 @@ all csv IDS for v36:
 
 |CSV files  |ID|
 |-----------|--|
-|locales.csv|1 |
-|billing_packages.csv|2 |
-globals.csv,3
-
-sounds.csv: 4
+|locales.csv|1|
+|billing_packages.csv|2|
+|globals.csv|3|
+|sounds.csv|4|
 
 resources.csv: 5
 
