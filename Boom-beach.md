@@ -34,4 +34,17 @@ major_verison : `43` build_verison: `87`
 |deepsea_parameters.csv|31|
 |exploration_costs.csv|32|
 |resource_ships.csv|35|
+|loot_boxes.csv|36|
+|liberated_income.csv|37|
+|regions.csv|38|
+|defense_rewards.csv|39|
+|locators.csv|40|
+|events.csv|41|
+|footsteps.csv|42|
+|persistent_event_rewards.csv|43|
+|shields.csv|45|
+|ab_tests.csv|46|
+|letters.csv|47|
 |ranks.csv|48|
+|countries.csv|49|
+|||
