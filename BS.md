@@ -1,4 +1,5 @@
-Version: `36`
+major_version: `36`
+build_version: `257`
 
 |CSV files |ID|
 |-|-|
