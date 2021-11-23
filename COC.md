@@ -36,3 +36,7 @@ major_version: `14` build_version: `211`
 |client_globals.csv|33|
 |alliance_badge_layers.csv|34|
 |alliance_levels.csv|35|
+|helpshift.csv|36|
+|variables.csv|37|
+|gem_bundles.csv|38|
+|village_objects.csv|39|
