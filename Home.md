@@ -11,5 +11,5 @@ Welcome to the Supercell-Games.CsvID wiki!
 
 ### [hay_day_pop](https://github.com/Enjoyop/Supercell-games--object-id/wiki/Hay-day-pop)
 
-# Command ID
-soon
+# Commands
+## [clash_of_clans]()
