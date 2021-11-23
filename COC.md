@@ -56,3 +56,13 @@ major_version: `14` build_version: `211`
 |pass_tasks.csv|53|
 |deploy_steps.csv|54|
 |upgrade_tasks.csv|55|
+|clan_tags.csv|56|
+|player_tags.csv|57|
+|particle_effects_3d.csv|58|
+|super_licences.csv|59|
+|village_backgrounds.csv|60|
+|skin_projectile_vis.csv|61|
+|3d.csv|69|
+|pets.csv|73|
+|3d_environment.csv|74|
+|chat_locales.csv|75|
