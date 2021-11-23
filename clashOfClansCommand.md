@@ -5,6 +5,6 @@
 
 |Reader Type|Reader Name|
 |-|-|
-|int|buildingID|
+|int|building id|
 |int|x cordinat|
 |int|y cordinat|
