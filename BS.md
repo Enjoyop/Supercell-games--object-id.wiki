@@ -1,4 +1,4 @@
-all csv IDS for v36:
+Version: `36`
 
 |CSV files |ID|
 |-|-|
@@ -49,19 +49,11 @@ all csv IDS for v36:
 |accessories.csv|50|
 |local_notifications.csv|51|
 |emotes.csv|52|
-
-emote_bundles.csv: 53
-
-player_map_environments.csv: 54
-
-map_templates.csv: 55
-
-seasonal_skin_sections.csv: 56
-
-skin_campaigns.csv: 57
-
-ranked_ranks.csv: 58
-
-ranked_locations.csv: 59
-
-carryables.csv: 60
+|emote_bundles.csv|53|
+|player_map_environments.csv|54|
+|map_templates.csv|55|
+|seasonal_skin_sections.csv|56|
+|skin_campaigns.csv|57|
+|ranked_ranks.csv|58|
+|ranked_locations.csv|59|
+|carryables.csv|60|
