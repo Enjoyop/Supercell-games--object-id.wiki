@@ -66,3 +66,22 @@ major_version: `14` build_version: `211`
 |pets.csv|73|
 |3d_environment.csv|74|
 |chat_locales.csv|75|
+
+major_version: `14` build_version: `555`
+|CSV files |ID|
+|-|-|
+|capital_ruins.csv|62|
+|capital_buildings.csv|63|
+|capital_decos.csv|64|
+|capital_obstacles.csv|65|
+|forge.csv|66|
+|capital_traps.csv|67|
+|capital_village_objects.csv|68|
+|capital_districts.csv|70|
+|capital_reputation.csv|71|
+|assets.csv|72|
+|capital_characters.csv|76|
+|capital_spells.csv|77|
+|capital_projectiles.csv|78|
+|capital_squads.csv|79|
+|capital_missions.csv|80|
