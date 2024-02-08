@@ -1,7 +1,7 @@
 version: `14.211`
 |CSV files |ID|
 |-|-|
-|buildings.csv|1|
+|buildings.csv|[`1`](https://github.com/Enjoyop/Supercell-games--object-id/wiki/1)|
 |locales.csv|2|
 |resources.csv|3|
 |characters.csv|4|
