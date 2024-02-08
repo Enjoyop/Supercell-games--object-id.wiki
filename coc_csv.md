@@ -1,4 +1,4 @@
-major_version: `14` build_version: `211`
+version: `14.211`
 |CSV files |ID|
 |-|-|
 |buildings.csv|1|
@@ -67,7 +67,7 @@ major_version: `14` build_version: `211`
 |3d_environment.csv|74|
 |chat_locales.csv|75|
 
-major_version: `14` build_version: `555`
+version: `14.555`
 |CSV files |ID|
 |-|-|
 |capital_ruins.csv|62|
